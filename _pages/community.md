@@ -1,6 +1,6 @@
 ---
 title: Community
-permalink: /community/
+permalink: /pages/community.html
 layout: page
 description: Association of Indian Go Players. Play with us! We're looking for Indians who are interested in the game of Go, and willing to play this wonderful strategy game.
 bodyClass: page-community
@@ -26,7 +26,7 @@ bodyClass: page-community
       <section class="official-card">
         <div class="official-card__body text-center">
           <h2 class="official-card__title">Selected Lessons</h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="video-grid">
             {% include responsive-iframe.html src="https://www.youtube.com/embed/C6pYkc0n3mg" title="Selected Lesson 1" %}
             {% include responsive-iframe.html src="https://www.youtube.com/embed/gXnPPuZS360" title="Selected Lesson 2" %}
           </div>
@@ -37,7 +37,7 @@ bodyClass: page-community
       <section class="official-card">
         <div class="official-card__body text-center">
           <h2 class="official-card__title">Latest Events</h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="video-grid">
             {% for video in site.data.links.latest_events.videos limit: 2 %}
               {% include responsive-iframe.html src=video.embed_url title=video.title %}
             {% endfor %}

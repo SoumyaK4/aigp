@@ -1,4 +1,5 @@
 ---
+permalink: /2026/01/29/sign-up-for-the-new-year-tournament.html
 title: Sign Up for the New Year Tournament
 date: "2026-01-29T14:19:27.263Z"
 img: /assets/images/news/leago-avatar.webp

@@ -19,7 +19,7 @@ description: "Workshop requests, teaching kit, club formation support, and outre
       <span class="official-card__meta">Workshop Request</span>
       <h2 class="official-card__title">Invite AIGP To Run A Session</h2>
       <p class="official-card__text">For a school, college, library, board game event, or community venue, share your city, expected audience size, age group, preferred dates, available boards, language needs, photo permissions, and whether the session is online or in person.</p>
-      <p class="mt-5"><a class="button button-primary" href="/contact/">Request A Workshop</a></p>
+      <p class="mt-5"><a class="button button-primary" href="/pages/contact.html">Request A Workshop</a></p>
     </div>
   </section>
   <aside class="official-card official-card--flat">
@@ -27,7 +27,7 @@ description: "Workshop requests, teaching kit, club formation support, and outre
       <span class="official-card__meta">Volunteer Path</span>
       <h2 class="official-card__title">Help Teach</h2>
       <p class="official-card__text">Volunteers can demonstrate rules, review beginner games, translate material, photograph events, mentor new organizers, or start local practice sessions.</p>
-      <p class="mt-5"><a class="button button-secondary" href="/community/">Join Community</a></p>
+      <p class="mt-5"><a class="button button-secondary" href="/pages/community.html">Join Community</a></p>
     </div>
   </aside>
 </div>
@@ -52,7 +52,7 @@ description: "Workshop requests, teaching kit, club formation support, and outre
   </div>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
     <div class="official-card"><div class="official-card__body"><h3 class="official-card__title">Create A Local Club</h3><p class="official-card__text">Start with a regular venue, a reliable weekly time, beginner boards, one public contact, and short reports that can be shared on AIGP channels.</p><p class="mt-5"><a class="button button-secondary" href="{{ site.data.links.leago.clubs }}" target="_blank" rel="noopener noreferrer">View Clubs</a></p></div></div>
-    <div class="official-card"><div class="official-card__body"><h3 class="official-card__title">Build A State Or Campus Network</h3><p class="official-card__text">Collect organizers, venues, active players, workshop leads, and city contacts. AIGP can help align announcements, Association Update notices, and event records.</p><p class="mt-5"><a class="button button-secondary" href="/contact/">Contact AIGP</a></p></div></div>
+    <div class="official-card"><div class="official-card__body"><h3 class="official-card__title">Build A State Or Campus Network</h3><p class="official-card__text">Collect organizers, venues, active players, workshop leads, and city contacts. AIGP can help align announcements, Association Update notices, and event records.</p><p class="mt-5"><a class="button button-secondary" href="/pages/contact.html">Contact AIGP</a></p></div></div>
   </div>
 </section>
 
@@ -97,14 +97,14 @@ description: "Workshop requests, teaching kit, club formation support, and outre
       <div class="official-card__body">
         <h3 class="official-card__title">Request A School Or College Workshop</h3>
         <p class="official-card__text">Use the contact form to share the institution, age range, expected group size, city, preferred dates, language needs, available boards, and whether teachers or parents will be present. AIGP will respond where a suitable volunteer or organizer is available.</p>
-        <p class="mt-5"><a class="button button-secondary" href="/contact/">Request A Workshop</a></p>
+        <p class="mt-5"><a class="button button-secondary" href="/pages/contact.html">Request A Workshop</a></p>
       </div>
     </article>
     <article class="official-card">
       <div class="official-card__body">
         <h3 class="official-card__title">Start Small And Continue Locally</h3>
         <p class="official-card__text">Begin with short games on 5x5, 7x7, or 9x9 boards, then offer a regular club time, a teacher or organizer contact, and a clear follow-up route through AIGP lessons, community groups, or a local session where available.</p>
-        <p class="mt-5"><a class="button button-secondary" href="/learn/">Browse Learning Resources</a></p>
+        <p class="mt-5"><a class="button button-secondary" href="/pages/learn.html">Browse Learning Resources</a></p>
       </div>
     </article>
     <article class="official-card">

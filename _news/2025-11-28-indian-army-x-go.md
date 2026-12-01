@@ -1,4 +1,5 @@
 ---
+permalink: /2025/10/04/indian-army-x-go.html
 title: Indian Army x Go
 date: "2025-11-28"
 img: /assets/images/news/whatsapp-image-2025-09-27-at-10.03.16-pm.webp

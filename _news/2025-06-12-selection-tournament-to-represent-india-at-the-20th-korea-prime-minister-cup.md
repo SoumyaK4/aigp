@@ -1,4 +1,5 @@
 ---
+permalink: /2025/06/27/selection-tournament-to-represent-india-at-the-20th-korea-prime-minister-cup.html
 title: Selection tournament to represent India at the 20th Korea Prime Minister Cup
 date: "2025-06-12"
 img: /assets/images/news/screenshot-from-2025-06-12-05-40-21.webp

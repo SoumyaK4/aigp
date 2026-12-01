@@ -1,4 +1,5 @@
 ---
+permalink: /2025/04/22/selection-tournament-to-represent-indias-team-at-the-3rd-asian-amateur-weiqi-championship.html
 title: Selection tournament to represent India's team at the 3rd Asian Amateur
   Weiqi Championship
 date: "2025-04-22T07:13:28.718Z"

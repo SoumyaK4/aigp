@@ -1,5 +1,5 @@
 ---
-registration_url: /community/
+registration_url: /pages/community.html
 display_date: Every Sunday
 time: 5:30 PM
 date: "2026-07-14"
@@ -7,7 +7,7 @@ registration_label: Join Community
 sort_date: '2027-01-31'
 organizer: Association of Indian Go Players
 external_url_label: Join Community
-organizer_contact: /contact/
+organizer_contact: /pages/contact.html
 status: ongoing
 location: Telegram/Whatsapp community
 format: Online

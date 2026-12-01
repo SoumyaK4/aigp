@@ -1,4 +1,5 @@
 ---
+permalink: /2024/06/28/asian-weiqi-championship-2024-invitation.html
 title: Asian Weiqi Championship 2024 Invitation
 date: "2024-06-28T08:09:55.746Z"
 img: /assets/images/news/awc2024l.webp

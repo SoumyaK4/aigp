@@ -1,4 +1,5 @@
 ---
+permalink: /2025/02/05/register-for-the-first-quarterly-tournament-of-2025-1.html
 title: Register for the first quarterly tournament of 2025
 date: "2025-02-05T16:54:43.612Z"
 img: /assets/images/news/aigp-online-cup.webp

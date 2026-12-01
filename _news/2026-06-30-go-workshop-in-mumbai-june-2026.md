@@ -1,4 +1,5 @@
 ---
+permalink: /2026/06/30/go-workshop-in-mumbai-june-2026.html
 title: Go Workshop in Mumbai - June 2026
 date: "2026-06-30T11:01:07.376Z"
 img: /assets/images/news/img_20260607_220353.webp

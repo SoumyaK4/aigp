@@ -1,4 +1,5 @@
 ---
+permalink: /2023/02/26/go-workshop-tournament-results.html
 title: Go Workshop and Tournament Results
 img: /assets/images/news/meeplecon_news_logo.webp
 img_alt: "Go Workshop and Tournament Results"

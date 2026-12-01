@@ -1,4 +1,5 @@
 ---
+permalink: /2022/07/26/shashwat-chandra-represent-india-kpmc-2022.html
 title: Shashwat Chandra to represent India in the 17th KPMC
 img: /assets/images/news/kpmc2022.webp
 img_alt: "Shashwat Chandra to represent India in the 17th KPMC"

@@ -1,4 +1,5 @@
 ---
+permalink: /2023/01/27/indias-first-open-go-convention-and-tournament-mumbai-18th-and-19th-feb.html
 title: India's First Open Go Convention and Tournament - Mumbai, 18th and 19th Feb
 img: /assets/images/news/meeplecon.webp
 img_alt: "India's First Open Go Convention and Tournament - Mumbai, 18th and 19th Feb"

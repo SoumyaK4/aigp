@@ -29,4 +29,4 @@ This site may use services such as Mailchimp, Formspree, Google reCAPTCHA, GoatC
 
 ## Contact
 
-For privacy questions or correction requests, use the [Contact](/contact/) page.
+For privacy questions or correction requests, use the [Contact](/pages/contact.html) page.

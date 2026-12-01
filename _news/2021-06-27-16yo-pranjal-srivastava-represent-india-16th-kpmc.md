@@ -1,4 +1,5 @@
 ---
+permalink: /2021/06/27/16yo-pranjal-srivastava-represent-india-16th-kpmc.html
 title: 16 year old Pranjal Srivastava to represent India at 16th KPMC
 img: /assets/images/news/kpmc_img.webp
 img_alt: "16 year old Pranjal Srivastava to represent India at 16th KPMC"

@@ -20,6 +20,7 @@ collections:
     fields: # The fields for each document, usually in front matter
       - {label: "Title", name: "title", widget: "string"}
       - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DDTHH:mm:ssZ"}
+      - {label: "Permanent URL", name: "permalink", widget: "hidden", required: false}
       - {label: "Categories", name: "categories", widget: "list", default: ["News"], required: true}
       - {label: "Featured Image", name: "img", widget: "image"}
       - {label: "Featured Image Alt Text", name: "img_alt", widget: "string", hint: "Describe the image for accessibility. Do not repeat only the title."}
@@ -69,7 +70,7 @@ collections:
       - {label: "Location / Platform", name: "location", widget: "string", required: false}
       - {label: "Organizer", name: "organizer", widget: "string"}
       - {label: "Organizer Contact", name: "organizer_contact", widget: "string"}
-      - {label: "Registration / Info URL", name: "registration_url", widget: "string", required: false, hint: "Optional override. Leave blank to link the event card button to this event page. Use /contact/, /community/, or a full external URL only when the button should go somewhere else."}
+      - {label: "Registration / Info URL", name: "registration_url", widget: "string", required: false, hint: "Optional override. Leave blank to link the event card button to this event page. Use /pages/contact.html, /pages/community.html, or a full external URL only when the button should go somewhere else."}
       - {label: "Button Label", name: "registration_label", widget: "string", required: false, default: "More Info", hint: "Text for the registration/info button."}
       - {label: "Featured Image", name: "img", widget: "image", required: false}
       - {label: "Featured Image Alt Text", name: "img_alt", widget: "string", required: false}

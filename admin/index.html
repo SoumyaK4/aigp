@@ -11,7 +11,7 @@
 </head>
 <body>
   <!-- Include the script that builds the page and powers Decap CMS -->
-  <script src="https://unpkg.com/decap-cms@3.14.1/dist/decap-cms.js"></script>
+  <script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"></script>
   <script>
     function registerCMSPlugins() {
       if (window.CMS && typeof window.CMS.registerCustomFormat === 'function') {
@@ -108,6 +108,9 @@
         }
 
         function buildDatedEntryUrl(entry, prefix) {
+          var permalink = entryValue(entry, 'permalink', '');
+          if (permalink) return permalink;
+
           var fileName = entryFileName(entry);
           var match = fileName.match(/^(\d{4})-(\d{2})-(\d{2})-(.+)\.md$/);
           if (match) {

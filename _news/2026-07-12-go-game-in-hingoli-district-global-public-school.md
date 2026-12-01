@@ -1,4 +1,5 @@
 ---
+permalink: /2026/07/10/go-game-in-hingoli-district-global-public-school.html
 title: Go game in Hingoli district, Global Public School
 date: "2026-07-10T06:39:09.612Z"
 img: /assets/images/news/whatsapp-image-2026-07-11-at-10.41.51-pm.webp

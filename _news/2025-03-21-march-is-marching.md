@@ -1,4 +1,5 @@
 ---
+permalink: /2025/03/20/march-is-marching.html
 title: March is Marching
 date: "2025-03-21"
 img: /assets/images/news/screenshot-from-2025-03-21-06-09-37.webp

@@ -1,4 +1,5 @@
 ---
+permalink: /2025/05/01/upcoming-workshop-at-bennett-university-6th-may-2025-6-pm.html
 title: Upcoming Workshop at Bennett University - 6th May 2025, 6 PM
 date: "2025-05-05"
 img: /assets/images/news/whatsapp-image-2025-05-05-at-2.31.10-pm.webp

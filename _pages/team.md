@@ -70,7 +70,7 @@ bodyClass: page-team
       <span class="official-card__meta">Recognition Updates</span>
       <h2 class="official-card__title">Add Or Correct A Contributor</h2>
       <p class="official-card__text">If someone has helped AIGP and should be listed here, send their name, role, city if public, contribution summary, and an optional photo through the contact page. For corrections, include the exact wording that should change.</p>
-      <p class="mt-5"><a class="button button-primary" href="/contact/">Contact AIGP</a></p>
+      <p class="mt-5"><a class="button button-primary" href="/pages/contact.html">Contact AIGP</a></p>
     </div>
   </div>
 </section>

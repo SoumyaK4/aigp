@@ -23,6 +23,9 @@
   {% if page.url == "/" %}{% assign is_active = true %}{% endif %}
 {% else %}
   {% if page_url == item_url or page_url contains item_url %}{% assign is_active = true %}{% endif %}
+  {% if resolved_item_url == '/pages/news.html' %}
+    {% if page.layout == 'news_list' or page.collection == 'news' %}{% assign is_active = true %}{% endif %}
+  {% endif %}
 {% endif %}
 {% for child in item.children %}
   {% assign resolved_child_url = child.url %}

@@ -1,4 +1,5 @@
 ---
+permalink: /2023/05/08/news-article-on-aigp-korean-baduk-federation-website.html
 title: News Article on AIGP on the Korean Baduk Federation website
 img: /assets/images/news/kbf_article.webp
 img_alt: "News Article on AIGP on the Korean Baduk Federation website"

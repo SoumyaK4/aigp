@@ -1,4 +1,5 @@
 ---
+permalink: /2025/11/30/november-updates.html
 title: November Updates
 date: "2025-12-05"
 img: /assets/images/news/dsc01919.webp

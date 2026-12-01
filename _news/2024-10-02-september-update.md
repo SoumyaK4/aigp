@@ -1,4 +1,5 @@
 ---
+permalink: /2024/10/02/september-update.html
 title: September Update
 date: "2024-10-02T12:41:44.390Z"
 img: /assets/images/news/screenshot-from-2024-10-02-18-28-07.webp

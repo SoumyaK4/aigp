@@ -51,7 +51,6 @@ defaults:
 
 include:
   - _pages
-  - _redirects
 
 # Pagination
 pagination:

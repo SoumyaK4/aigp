@@ -1,4 +1,5 @@
 ---
+permalink: /2025/04/01/indo-malaysian-friendship-cup.html
 title: Indo-Malaysian Friendship Cup
 date: "2025-04-01T16:39:33.079Z"
 img: /assets/images/news/indo-mal.webp

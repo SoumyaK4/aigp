@@ -1,4 +1,5 @@
 ---
+permalink: /2025/05/05/the-quarterly-tournament-results.html
 title: The Quarterly Tournament Results
 date: "2025-05-05T13:13:16.559Z"
 img: /assets/images/news/screenshot-from-2025-05-05-18-44-18.webp

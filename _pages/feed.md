@@ -10,7 +10,7 @@ description: Subscribe to AIGP news feeds.
     <div class="section-heading">
       <span class="section-eyebrow">Subscribe</span>
       <h1 class="section-title">Feeds</h1>
-      <p class="section-summary">Use these feeds in an RSS reader to follow AIGP news, official notices, and category-specific updates.</p>
+      <p class="section-summary">Follow AIGP news and official notices in your feed reader.</p>
     </div>
 
     <div class="card-grid card-grid--3 mb-8">

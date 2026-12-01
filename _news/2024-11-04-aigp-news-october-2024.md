@@ -1,4 +1,5 @@
 ---
+permalink: /2024/11/04/aigp-news-october-2024.html
 title: AIGP News October 2024
 date: "2024-11-04T14:36:57.493Z"
 img: /assets/images/news/2nd-bangalore.webp

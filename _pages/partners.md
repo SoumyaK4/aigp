@@ -26,7 +26,7 @@ description: "AIGP partner, supporter, sponsor, host, and collaborator informati
       <span class="official-card__meta">Contact</span>
       <h2 class="official-card__title">Partner Or Support AIGP</h2>
       <p class="official-card__text">Use the contact page for sponsorship, venue hosting, school programs, equipment support, media coverage, platform collaboration, or public event support.</p>
-      <p class="mt-5"><a class="button button-primary" href="/contact/">Start A Conversation</a></p>
+      <p class="mt-5"><a class="button button-primary" href="/pages/contact.html">Start A Conversation</a></p>
     </div>
   </aside>
 </div>
@@ -36,7 +36,7 @@ description: "AIGP partner, supporter, sponsor, host, and collaborator informati
     <span class="official-card__meta">Donation Policy</span>
     <h2 class="official-card__title">Start With A Conversation</h2>
     <p class="official-card__text">{{ site.data.support.policy.message }}</p>
-    <p class="mt-5"><a class="button button-primary" href="{{ '/contact/' | relative_url }}">Contact AIGP</a></p>
+    <p class="mt-5"><a class="button button-primary" href="{{ '/pages/contact.html' | relative_url }}">Contact AIGP</a></p>
   </div>
 </section>
 

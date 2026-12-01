@@ -1,4 +1,5 @@
 ---
+permalink: /2023/09/27/august-challenge-winners-next-challenge-announcement.html
 title: August challenge winners & next challenge announcement
 date: "2023-09-27T11:06:25.631Z"
 img: /assets/images/news/photo1694526887.webp

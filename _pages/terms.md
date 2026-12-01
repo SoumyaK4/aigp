@@ -19,7 +19,7 @@ External websites are provided for convenience. AIGP does not control third-part
 
 ## Accuracy
 
-AIGP aims to keep information accurate and current. If you notice an error, please use the [Contact](/contact/) page.
+AIGP aims to keep information accurate and current. If you notice an error, please use the [Contact](/pages/contact.html) page.
 
 ## Participation
 

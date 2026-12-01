@@ -3,6 +3,7 @@ layout: news_list
 title: News
 description: News about the Association of Indian Go Players. The AIGP conducts various tournaments and events. We have weekly meetups.
 permalink: /news/
+first_page_url: /pages/news.html
 pagination:
   enabled: true
   collection: news

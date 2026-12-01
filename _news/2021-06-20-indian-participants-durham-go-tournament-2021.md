@@ -1,4 +1,5 @@
 ---
+permalink: /2021/06/20/indian-participants-durham-go-tournament-2021.html
 title: Indian participants at the Durham Go Tournament, 2021
 date: "2021-06-20T06:51:51.751Z"
 img: https://durhamgo.club/logo.png

@@ -1,4 +1,5 @@
 ---
+permalink: /2023/01/22/physical_meetup_in_kolkata.html
 title: Physical Meetup in Kolkata
 img: /assets/images/news/kolkata20230122.webp
 img_alt: "Physical Meetup in Kolkata"

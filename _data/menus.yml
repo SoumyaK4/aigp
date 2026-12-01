@@ -21,29 +21,29 @@ main:
     weight: 1
     show_in_header: false
   - name: "News"
-    url: "/news/"
+    url: "/pages/news.html"
     weight: 2
     children:
       - name: "Official Notices"
         url: "/notices/"
       - name: "Latest News"
-        url: "/news/"
+        url: "/pages/news.html"
       - name: "News Categories"
         url: "/news/category/"
   - name: "Learn"
-    url: "/learn/"
+    url: "/pages/learn.html"
     weight: 3
     children:
       - name: "Your Go Path"
         url: "/pathways/"
       - name: "Learn Go"
-        url: "/learn/"
+        url: "/pages/learn.html"
   - name: "Community"
-    url: "/community/"
+    url: "/pages/community.html"
     weight: 4
     children:
       - name: "Community"
-        url: "/community/"
+        url: "/pages/community.html"
       - name: "Tournaments"
         url: "leago.events"
       - name: "Events"
@@ -55,7 +55,7 @@ main:
       - name: "Representatives"
         url: "/representatives/"
   - name: "Contact"
-    url: "/contact/"
+    url: "/pages/contact.html"
     weight: 5
     show_in_header: false
   - name: "About"
@@ -67,7 +67,7 @@ main:
       - name: "Team"
         url: "/team/"
       - name: "Contact"
-        url: "/contact/"
+        url: "/pages/contact.html"
       - name: "Partners"
         url: "/partners/"
       - name: "Outreach"
@@ -81,16 +81,16 @@ footer:
     url: "/notices/"
     weight: 1
   - name: "Learn"
-    url: "/learn/"
+    url: "/pages/learn.html"
     weight: 2
   - name: "News"
-    url: "/news/"
+    url: "/pages/news.html"
     weight: 3
   - name: "Community"
-    url: "/community/"
+    url: "/pages/community.html"
     weight: 4
   - name: "Contact"
-    url: "/contact/"
+    url: "/pages/contact.html"
     weight: 5
   - name: "About"
     url: "/about/"

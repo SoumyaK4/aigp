@@ -1,4 +1,5 @@
 ---
+permalink: /2025/09/10/indo-vietnam-friendship-cup.html
 title: India-Vietnam Friendship Cup
 date: "2025-09-10T14:40:02.797Z"
 img: /assets/images/news/india-vietnam-2025.webp

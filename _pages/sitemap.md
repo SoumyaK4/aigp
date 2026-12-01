@@ -24,14 +24,14 @@ description: Browse the main public pages and archives on the AIGP website.
           <ul class="official-list">
             <li><a href="{{ '/' | relative_url }}">Home</a></li>
             <li><a href="{{ '/notices/' | relative_url }}">Official Notices</a></li>
-            <li><a href="{{ '/news/' | relative_url }}">News</a></li>
+            <li><a href="{{ '/pages/news.html' | relative_url }}">News</a></li>
             <li><a href="{{ '/events/' | relative_url }}">Events</a></li>
             <li><a href="{{ site.data.links.leago.events }}" target="_blank" rel="noopener noreferrer">Tournaments</a></li>
             <li><a href="{{ site.data.links.leago.ratings }}" target="_blank" rel="noopener noreferrer">Players/Ratings</a></li>
             <li><a href="{{ site.data.links.leago.clubs }}" target="_blank" rel="noopener noreferrer">Clubs</a></li>
-            <li><a href="{{ '/learn/' | relative_url }}">Learn</a></li>
+            <li><a href="{{ '/pages/learn.html' | relative_url }}">Learn</a></li>
             <li><a href="{{ '/pathways/' | relative_url }}">Your Go Path</a></li>
-            <li><a href="{{ '/community/' | relative_url }}">Community</a></li>
+            <li><a href="{{ '/pages/community.html' | relative_url }}">Community</a></li>
           </ul>
         </div>
       </article>
@@ -63,7 +63,7 @@ description: Browse the main public pages and archives on the AIGP website.
             <li><a href="{{ '/notices/feed.xml' | relative_url }}">Notice Feed</a></li>
             <li><a href="{{ '/news/category/' | relative_url }}">News Categories</a></li>
             <li><a href="{{ '/notices/type/' | relative_url }}">Notice Types</a></li>
-            <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+            <li><a href="{{ '/pages/contact.html' | relative_url }}">Contact</a></li>
             <li><a href="{{ '/contact-escalation/' | relative_url }}">Contact Escalation</a></li>
             <li><a href="{{ '/code-of-conduct/' | relative_url }}">Code of Conduct</a></li>
             <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>

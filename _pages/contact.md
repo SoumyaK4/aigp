@@ -1,6 +1,6 @@
 ---
 title: Contact Us
-permalink: /contact/
+permalink: /pages/contact.html
 layout: page
 description: "Contact Us. Looking for Indians who are interested in the game of Go? Join our community, or get in touch!"
 ---

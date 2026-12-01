@@ -54,14 +54,14 @@ use_lightbox: true
           <small>Official ratings and records</small>
         </span>
       </a>
-      <a href="{{ '/learn/' | relative_url }}">
+      <a href="{{ '/pages/learn.html' | relative_url }}">
         <svg class="home-link-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4.5A3.5 3.5 0 0 1 8.5 1H20v18H8.5A3.5 3.5 0 0 0 5 22.5v-18Zm3.5-1A1.5 1.5 0 0 0 7 5v13.3a5.4 5.4 0 0 1 1.5-.3H18V3.5H8.5Z"/></svg>
         <span>
           <strong>Learn Go</strong>
           <small>Beginner resources and lessons</small>
         </span>
       </a>
-      <a href="{{ '/community/' | relative_url }}">
+      <a href="{{ '/pages/community.html' | relative_url }}">
         <svg class="home-link-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm8.5 1a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7ZM2 20a6 6 0 0 1 12 0v1H2v-1Zm12.5-1.7a7.5 7.5 0 0 0-2.1-4.2A5.5 5.5 0 0 1 22 18v1h-7.5v-.7Z"/></svg>
         <span>
           <strong>Community</strong>

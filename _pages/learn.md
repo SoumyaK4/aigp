@@ -1,6 +1,6 @@
 ---
 title: Learn Go
-permalink: /learn/
+permalink: /pages/learn.html
 layout: page
 bodyClass: page-learn
 description: We at the Association of Indian Go Players (AIGP) will be happy to teach players of all levels the wonderful game of Go. Please join our community, and we will be glad to have you in our weekly sessions.

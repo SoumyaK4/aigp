@@ -26,4 +26,4 @@ AIGP aims to maintain a welcoming, fair, and respectful environment for Go playe
 
 ## Reporting
 
-Concerns can be sent through the [Contact](/contact/) page. For urgent or sensitive concerns, follow the [Contact and Escalation Policy](/contact-escalation/).
+Concerns can be sent through the [Contact](/pages/contact.html) page. For urgent or sensitive concerns, follow the [Contact and Escalation Policy](/contact-escalation/).

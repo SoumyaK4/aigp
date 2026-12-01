@@ -1,4 +1,5 @@
 ---
+permalink: /2023/11/08/lots-of-november-updates.html
 title: Lots of November updates
 date: "2023-11-08T06:19:12.390Z"
 img: /assets/images/news/whatsapp-image-2023-10-30-at-8.55.05-pm.webp

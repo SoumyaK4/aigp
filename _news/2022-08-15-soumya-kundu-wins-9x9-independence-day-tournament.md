@@ -1,4 +1,5 @@
 ---
+permalink: /2022/08/15/soumya-kundu-wins-9x9-independence-day-tournament.html
 title: Soumya Kundu wins the 9x9 Independence Day Tournament
 date: "2022-08-15T15:28:11.640Z"
 img: /assets/images/news/soumya.webp

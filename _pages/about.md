@@ -25,7 +25,7 @@ permalink: /about/
       <span class="official-card__meta">Start Here</span>
       <h2 class="official-card__title">Find the right path</h2>
       <p class="official-card__text">New players can begin with Learn Go and Community. Active players should follow News, Official Notices, and Leago links for events and ratings.</p>
-      <p class="mt-5 flex flex-wrap gap-2"><a class="button button-primary" href="/learn/">Learn Go</a><a class="button button-secondary" href="/community/">Community</a></p>
+      <p class="mt-5 flex flex-wrap gap-2"><a class="button button-primary" href="/pages/learn.html">Learn Go</a><a class="button button-secondary" href="/pages/community.html">Community</a></p>
     </div>
   </aside>
 </div>

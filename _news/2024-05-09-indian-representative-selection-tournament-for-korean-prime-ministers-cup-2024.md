@@ -1,4 +1,5 @@
 ---
+permalink: /2024/05/09/indian-representative-selection-tournament-for-korean-prime-ministers-cup-2024.html
 title: Indian Representative Selection Tournament for Korean Prime Minister's
   Cup, 2024
 date: "2024-05-09T12:23:46.912Z"

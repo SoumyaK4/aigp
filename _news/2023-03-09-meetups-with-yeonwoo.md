@@ -1,4 +1,5 @@
 ---
+permalink: /2023/03/09/meetups-with-yeonwoo.html
 title: Delhi and Mumbai meetups with Yeonwoo!
 img: /assets/images/news/yeonwoo_iit_group.webp
 img_alt: "Delhi and Mumbai meetups with Yeonwoo!"

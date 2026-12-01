@@ -1,4 +1,5 @@
 ---
+permalink: /2021/04/05/indian-participants-48th-paris-tournament-2021.html
 title: Indian participants at the 48th Paris International Tournament, 2021
 date: "2021-04-05T06:51:15.839Z"
 img: https://paris2021.jeudego.org/img/Affiche_2021_255_360.png

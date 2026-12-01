@@ -1,4 +1,5 @@
 ---
+permalink: /2022/11/16/pranjal-srivastava-to-represent-india-in-the-2022-wagc.html
 title: Pranjal Srivastava to represent India in the 2022 WAGC
 img: /assets/images/news/wagc2022.webp
 img_alt: "Pranjal Srivastava to represent India in the 2022 WAGC"

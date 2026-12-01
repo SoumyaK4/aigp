@@ -33,7 +33,7 @@ description: How to contact AIGP and escalate official association concerns.
       <span class="official-card__meta">General Questions</span>
       <h2 class="official-card__title">Use Contact</h2>
       <p class="official-card__text">For membership enquiries, workshops, website corrections, and routine questions, use the contact page.</p>
-      <p class="mt-5"><a class="button button-primary" href="/contact/">Contact AIGP</a></p>
+      <p class="mt-5"><a class="button button-primary" href="/pages/contact.html">Contact AIGP</a></p>
     </div>
   </aside>
 </div>

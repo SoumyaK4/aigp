@@ -1,4 +1,5 @@
 ---
+permalink: /2023/08/02/mumbai-meetups-and-monthly-challenges.html
 title: Mumbai meetups and Monthly Challenges
 date: "2023-08-02T12:16:27.537Z"
 img: /assets/images/news/whatsapp-image-2023-08-02-at-5.48.17-pm.webp

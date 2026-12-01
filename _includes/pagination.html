@@ -13,7 +13,7 @@
       {% if page_number == pagination.page %}
         <li><span class="{{ pagination_current_class }}">{{ page_number }}</span></li>
       {% elsif page_number == 1 %}
-        <li><a class="{{ pagination_link_class }}" href="{{ '/news/' | relative_url }}">{{ page_number }}</a></li>
+        <li><a class="{{ pagination_link_class }}" href="{{ pagination.first_page_path | relative_url }}">{{ page_number }}</a></li>
       {% else %}
         <li><a class="{{ pagination_link_class }}" href="{{ '/news/page/' | append: page_number | append: '/' | relative_url }}">{{ page_number }}</a></li>
       {% endif %}

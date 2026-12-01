@@ -1,4 +1,5 @@
 ---
+permalink: /2024/12/20/represent-india-at-the-international-humanitarian-games-2025.html
 title: Represent India at the International Humanitarian Games 2025
 date: "2024-12-19"
 img: https://www.humanitariangames.org/image/%DA%AF%D9%88%20psd-min_1734360825.jpg

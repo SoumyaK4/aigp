@@ -17,4 +17,4 @@ Until a full formal document is published here, AIGP operates with the following
 - Represent Indian Go players in international forums and competitions.
 - Keep official decisions discoverable through the [Official Notices](/notices/) page.
 
-For governance questions, use the [Contact](/contact/) page or the [Contact and Escalation Policy](/contact-escalation/).
+For governance questions, use the [Contact](/pages/contact.html) page or the [Contact and Escalation Policy](/contact-escalation/).

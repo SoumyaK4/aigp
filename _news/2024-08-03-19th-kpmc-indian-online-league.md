@@ -1,4 +1,5 @@
 ---
+permalink: /2024/08/03/19th-kpmc-indian-online-league.html
 title: "19th KPMC & Indian Online League "
 date: "2024-08-03T13:54:05.777Z"
 img: /assets/images/news/saran.webp
